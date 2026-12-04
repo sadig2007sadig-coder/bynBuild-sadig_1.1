@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#18231e"><title>كتاب الرياضيات التفاعلي 3D</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="ambient"></div>
+<header class="topbar"><div class="brand"><span class="brand-mark">∑</span><div><b>المختبر الرياضي</b><small>كتاب تفاعلي ثلاثي الأبعاد</small></div></div><button id="tocBtn" class="quiet">☰ <span>الفهرس</span></button></header>
+<main>
+<section class="intro"><div class="eyebrow">الصف الثالث الثانوي · القسم العلمي</div><h1 id="bookTitle">كتاب الرياضيات التفاعلي</h1><p>اقلب صفحات المعرفة، جرّب النموذج، ثم اختبر فهمك.</p></section>
+<section class="stage-wrap">
+<div class="stage-label"><span id="unitCount">الوحدة ١ من ٧</span><span class="live-dot">تجربة تفاعلية</span></div>
+<div class="book-stage" id="bookStage">
+<div class="book-shadow"></div><div class="book">
+<div class="cover"></div><div class="spine"></div>
+<div class="page left-page">
+<div class="page-head"><span id="pageNo">٠١</span><span>دفتر المفاهيم</span></div>
+<div class="unit-kicker" id="unitKicker">الوحدة الأولى</div><h2 id="lessonTitle">الأعداد المركبة</h2>
+<p class="concept" id="concept"></p>
+<div class="rule-box"><small>المبدأ / القاعدة</small><strong id="principle"></strong></div>
+<div class="vocab" id="vocab"></div>
+<div class="flap" id="flap"><div class="flap-top">✦ اكشف التفسير بعد التنبؤ</div><div id="whyText">اختر إجابتك أولاً لفتح هذا الغطاء.</div></div>
+<div class="stamp" id="stamp">أُتقنت<br><b>✓</b></div>
+</div>
+<div class="right-page">
+<div class="page-head"><span>مختبر الرسم</span><span>اضغط على النموذج</span></div>
+<div class="model-caption" id="modelCaption">النموذج التفاعلي</div>
+<div class="model-area"><canvas id="scene"></canvas><div class="model-hint">المس النموذج لتفعيل الحركة</div></div>
+<div class="model-note" id="modelNote">راقب كيف يتغير التمثيل عند التفاعل.</div>
+<div class="interaction-list"><span>● اضغط للتجربة</span><span>● شاهد العرض</span><span>● أجب عن التوقع</span></div>
+</div>
+</div>
+<div class="bookmark"></div>
+</div>
+<div class="stage-controls"><button id="prevBtn" aria-label="السابق">→</button><button id="demoBtn" class="demo">▶ شاهد العرض</button><button id="nextBtn" aria-label="التالي">←</button></div>
+</section>
+<section class="quiz-card">
+<div class="quiz-heading"><div><span class="eyebrow">قبل تشغيل التجربة</span><h3>توقّع النتيجة</h3></div><span class="quiz-icon">?</span></div>
+<p id="quizQuestion"></p><div id="choices" class="choices"></div><div id="feedback" class="feedback" aria-live="polite"></div>
+</section>
+<footer><span>مبني على كتاب التمارين المرفق · وزارة التربية والتعليم اليمنية</span><span id="progressText">التقدم: ٠ / ٧</span></footer>
+</main>
+<aside id="toc" class="toc"><div class="toc-head"><h3>فهرس الوحدات</h3><button id="closeToc">✕</button></div><div id="tocItems"></div></aside><div id="shade"></div>
+<script src="data.js"></script><script type="module" src="app.js"></script>
+</body></html>
